@@ -1,0 +1,101 @@
+---
+---
+
+<section id="servicios" class="services">
+    <div class="container">
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <p class="section-subtitle">Ofrecemos soluciones completas para todas tus necesidades digitales</p>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🌐</div>
+                <h3>Desarrollo Web</h3>
+                <p>Sitios web modernos, rápidos y optimizados para todos los dispositivos.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Apps Móviles</h3>
+                <p>Aplicaciones nativas e híbridas para iOS y Android con la mejor UX.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">☁️</div>
+                <h3>Cloud Solutions</h3>
+                <p>Migración y optimización en la nube para mayor escalabilidad.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🔒</div>
+                <h3>Ciberseguridad</h3>
+                <p>Protección integral de datos y sistemas contra amenazas digitales.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>Analytics</h3>
+                <p>Análisis de datos avanzado para tomar decisiones inteligentes.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🤖</div>
+                <h3>IA & Automatización</h3>
+                <p>Inteligencia artificial y automatización de procesos empresariales.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .services {
+        padding: 100px 0;
+        background: #f8fafc;
+    }
+
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 2rem;
+    }
+
+    .service-card {
+        background: white;
+        padding: 2.5rem;
+        border-radius: 16px;
+        text-align: center;
+        transition: all 0.3s ease;
+        border: 1px solid #e2e8f0;
+    }
+
+    .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    }
+
+    .service-icon {
+        font-size: 3rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .service-card h3 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        color: #1e293b;
+    }
+
+    .service-card p {
+        color: #64748b;
+        line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+        .services-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .service-card {
+            padding: 1.5rem;
+        }
+    }
+</style>
